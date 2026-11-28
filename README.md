@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="lilay: A simple command-line tool written in Python" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="lilay: A Python command-line stub that prints hello" width="880"></p>
 
-<p align="center"><strong>A simple command-line tool written in Python</strong></p>
+<p align="center"><strong>A Python command-line stub that prints hello</strong></p>
 
 <p align="center"><a href="https://github.com/conao3/python-lilay/stargazers"><img src="https://img.shields.io/github/stars/conao3/python-lilay?style=flat" alt="GitHub stars"></a></p>
 
